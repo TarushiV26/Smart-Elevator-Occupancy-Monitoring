@@ -94,8 +94,4 @@ This is an educational monitoring prototype. It is not certified for installatio
 
 ## Author
 
-[Your Name]
-
-## License
-
-This project is available under the MIT License.
+Tarushi Verma
